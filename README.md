@@ -24,7 +24,7 @@ Open to **Senior Backend** and **AI-focused backend** roles, remote or onsite.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sagar409-conflict&bg_color=07101D&color=9FB1C9&line=5EEAD4&point=FBBF24&area=true&area_color=5EEAD4&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
+  <img src="assets/activity.svg" width="100%" alt="Contribution graph for the last year, with current and longest streaks" />
 </p>
 
 ## 🧭 Journey
