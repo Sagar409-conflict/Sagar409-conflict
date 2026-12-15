@@ -19,8 +19,7 @@ Open to **Senior Backend** and **AI-focused backend** roles, remote or onsite.
 ## 🔥 Streaks and activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sagar409-conflict&background=07101D&border=1E3A5F&stroke=1E3A5F&ring=5EEAD4&fire=FBBF24&currStreakNum=EAF2FB&sideNums=EAF2FB&currStreakLabel=5EEAD4&sideLabels=9FB1C9&dates=9FB1C9" width="49%" alt="Contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Sagar409-conflict&show_icons=true&include_all_commits=true&bg_color=07101D&title_color=5EEAD4&icon_color=FBBF24&text_color=EAF2FB&border_color=1E3A5F&ring_color=5EEAD4" width="49%" alt="GitHub stats" />
+  <img src="assets/stats.svg" width="100%" alt="GitHub stats: contributions, commits, pull requests, issues, public repos and stars" />
 </p>
 
 <p align="center">

@@ -1,4 +1,4 @@
-name: Update contribution graph
+name: Update profile stats
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/scripts/activity.mjs", ".github/workflows/activity.yml"]
+    paths: [".github/scripts/**", ".github/workflows/activity.yml"]
 
 permissions:
   contents: write
@@ -19,13 +19,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Draw the graph
-        run: node .github/scripts/activity.mjs
+      - name: Draw the graph and stats
+        run: |
+          node .github/scripts/activity.mjs
+          node .github/scripts/stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
-          git diff --cached --quiet || (git commit -m "Update contribution graph" && git push)
+          git add assets/activity.svg assets/stats.svg
+          git diff --cached --quiet || (git commit -m "Update profile stats" && git push)
