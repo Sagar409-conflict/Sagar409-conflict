@@ -2,7 +2,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const USER = "Sagar409-conflict";
-const token = process.env.GITHUB_TOKEN;
+const token = (process.env.PROFILE_TOKEN || process.env.GITHUB_TOKEN);
 const query = `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`;
 
 const res = await fetch("https://api.github.com/graphql", {
